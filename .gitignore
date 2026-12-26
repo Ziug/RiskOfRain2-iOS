@@ -1,0 +1,35 @@
+# Build outputs & scratch
+/build_out/
+/native_bins/
+/GameShell/
+/out/
+/tmp*/
+
+# .NET build artifacts
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Copyrighted game files & packaged binaries (NEVER commit!)
+*.ipa
+*.app
+*.dll
+*.dylib
+*.bundle
+*.bnk
+*.wem
+*.assets
+*.resource
+*.resS
+globalgamemanagers*
+level[0-9]*
+catalog.json
+
+# OS / Editor clutter
+.DS_Store
+*.log
+*.o
+*.a
+.vscode/
+.idea/
