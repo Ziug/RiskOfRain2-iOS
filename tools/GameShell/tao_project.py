@@ -43,6 +43,12 @@ with open(os.path.join(proj, "Assets/link.xml"), "w") as f:
 mods = sorted(d for d in os.listdir(UNITY) if d.startswith("com.unity.modules."))
 os.makedirs(os.path.join(proj, "Packages"), exist_ok=True)
 json.dump({"dependencies": {m: "1.0.0" for m in mods}}, open(os.path.join(proj, "Packages/manifest.json"), "w"), indent=1)
+# Write ProjectVersion.txt so Unity does not treat a fresh project as a legacy pre-UPM upgrade
+# and inject default packages (com.unity.textmeshpro, com.unity.ugui, com.unity.timeline) that collide with RoR2's prebuilt DLLs.
+ps_dir = os.path.join(proj, "ProjectSettings")
+os.makedirs(ps_dir, exist_ok=True)
+with open(os.path.join(ps_dir, "ProjectVersion.txt"), "w", encoding="utf-8", newline="\n") as vf:
+    vf.write("m_EditorVersion: 2021.3.33f1\nm_EditorVersionWithRevision: 2021.3.33f1 (ee5a2aa03ab2)\n")
 
 ed = os.path.join(proj, "Assets/Editor")
 os.makedirs(ed, exist_ok=True)

@@ -171,7 +171,7 @@ else
 fi
 
 echo "=== [5/6] Unity iOS Incremental Build + Xcode Release Build ==="
-"$UNITY_APP/Contents/MacOS/Unity" -batchmode -nographics -quit \
+"$UNITY_APP/Contents/MacOS/Unity" -batchmode -nographics -quit -buildTarget iOS \
   -projectPath "$GAMESHELL" -executeMethod ShellBuild.IOS -logFile "$WORK_DIR/unity_build.log"
 grep '\[SHELL\]' "$WORK_DIR/unity_build.log" | tail -n 5 || true
 
