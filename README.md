@@ -12,7 +12,29 @@
 
 > **Foundation & Credit**: Built on top of **[carot1209/ror2-ios](https://github.com/carot1209/ror2-ios)** — thank you to `@carot1209` for creating the original PC→iOS AssetBundle, DXBC→Metal `ShaderGraft`, and `GameShell` foundation!
 
+<br/>
+
+<img src="docs/media/gameplay.gif" alt="Risk of Rain 2 running natively on iPhone 15 Pro" width="760"/>
+
+*Live 60 FPS gameplay on iPhone 15 Pro (Apple Metal) — native ARM64 audio, live HUD skill icons, and enemy health bars.*
+
 </div>
+
+---
+
+## 📸 Showcase & Screenshots
+
+| Live Combat & HUD | DLC1 + DLC2 Character Select | Pause → Drag-and-Drop Layout Editor |
+|:---:|:---:|:---:|
+| <img src="docs/media/gameplay.jpg" alt="Gameplay with Beetle Queen boss and live HUD touch controls" width="280"/> | <img src="docs/media/character_select.jpg" alt="Character select showing Survivors of the Void and Seekers of the Storm DLCs enabled" width="280"/> | <img src="docs/media/layout_editor.jpg" alt="In-game touch layout editor with Save, Reset, and Cancel" width="280"/> |
+
+<details>
+<summary><b>🎬 Watch Seekers of the Storm (DLC2) — Gilded Blessing in action on iOS</b></summary>
+<br/>
+<div align="center">
+  <img src="docs/media/dlc_sots.gif" alt="Receiving Gilded Blessing from Seekers of the Storm DLC on iOS" width="680"/>
+</div>
+</details>
 
 ---
 
@@ -69,8 +91,8 @@ Measured with the included benchmark suite against the unoptimized `v1.10` port:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/ror2-ios-enhanced.git
-cd ror2-ios-enhanced
+git clone https://github.com/Ziug/RiskOfRain2-iOS.git
+cd RiskOfRain2-iOS
 ```
 
 ### 2. Build the `.ipa` (one command)
